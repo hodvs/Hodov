@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ANDREY KHODOV — AI CREATOR</title>
+    <meta name="description" content="ANDREY KHODOV — AI CREATOR. VIDEO GENERATIONS, IMAGE GENERATION.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+</head>
+<body>
+
+    <!-- CUSTOM CURSOR -->
+    <div class="cursor" id="cursor"></div>
+    <div class="cursor-dot" id="cursorDot"></div>
+
+    <!-- NAV GRADIENT OVERLAY -->
+    <div class="nav-gradient"></div>
+
+    <!-- FIXED NAV -->
+    <nav class="nav" id="nav">
+        <a href="#" class="nav-name" data-page="videos">ANDREY KHODOV</a>
+        <div class="nav-right" id="navRight">
+            <a href="#" class="nav-link active" data-page="videos">VIDEO GENERATION</a>
+            <a href="#" class="nav-link" data-page="images">IMAGE GENERATION</a>
+            <a href="#" class="nav-link" data-page="contacts">CONTACTS</a>
+        </div>
+        <button class="burger" id="burger" aria-label="Menu"><span></span><span></span><span></span></button>
+    </nav>
+
+    <!-- MOBILE MENU -->
+    <div class="mob" id="mob">
+        <a href="#" class="mob-link" data-page="videos">VIDEO GENERATION</a>
+        <a href="#" class="mob-link" data-page="images">IMAGE GENERATION</a>
+        <a href="#" class="mob-link" data-page="contacts">CONTACTS</a>
+    </div>
+
+    <!-- SCROLL TO TOP BUTTON (above socials) -->
+    <button class="scroll-top" id="scrollTop" aria-label="Scroll to top">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M18 15l-6-6-6 6"/></svg>
+    </button>
+
+    <!-- FIXED SOCIAL ICONS (hidden on contacts page) -->
+    <div class="socials" id="socials">
+        <a href="https://t.me/hodvs" target="_blank" aria-label="Telegram">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor"><path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/></svg>
+        </a>
+        <a href="https://www.instagram.com/hodvs" target="_blank" aria-label="Instagram">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="5"/><circle cx="17.5" cy="6.5" r="1.5" fill="currentColor" stroke="none"/></svg>
+        </a>
+        <a href="mailto:Thehodov@gmail.com" aria-label="Email">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M22 4L12 13L2 4"/></svg>
+        </a>
+    </div>
+
+    <!-- ===== PAGE: VIDEO GENERATION ===== -->
+    <div class="page page-videos active" id="pageVideos">
+        <div class="snap-container" id="snapContainer"></div>
+    </div>
+
+    <!-- ===== PAGE: IMAGE GENERATION ===== -->
+    <div class="page page-images" id="pageImages">
+        <div class="images-wrap">
+            <div class="img-grid" id="imgGrid"></div>
+        </div>
+    </div>
+
+    <!-- ===== PAGE: CONTACTS ===== -->
+    <div class="page page-contacts" id="pageContacts">
+        <div class="contact-wrap">
+            <div class="contact-top">
+                <div class="contact-photo">
+                    <img id="contactPhoto" src="Photo/Me.jpg" alt="ANDREY KHODOV">
+                </div>
+                <div class="contact-about">
+                    <h2 class="contact-heading">ANDREY KHODOV</h2>
+                    <p class="contact-role">AI CREATOR & VISUAL ARTIST</p>
+                    <p class="contact-desc">I CREATE VIDEO AND IMAGES USING AI. I TURN IDEAS INTO VISUAL EXPERIENCES. I HAVE WORKED WITH THE BIGGEST LEADERS ACROSS DIFFERENT INDUSTRIES. OPEN FOR COLLABORATIONS, COMMERCIAL PROJECTS AND CREATIVE PARTNERSHIPS.</p>
+                    <p class="contact-desc-ru">Я СОЗДАЮ ВИДЕО И ИЗОБРАЖЕНИЯ С ПОМОЩЬЮ ИИ. ПРЕВРАЩАЮ ИДЕИ В ВИЗУАЛЬНЫЙ ОПЫТ. Я РАБОТАЛ С КРУПНЕЙШИМИ ЛИДЕРАМИ РАЗНЫХ ИНДУСТРИЙ. ОТКРЫТ К СОТРУДНИЧЕСТВУ, КОММЕРЧЕСКИМ ПРОЕКТАМ И ТВОРЧЕСКОМУ ПАРТНЕРСТВУ.</p>
+                </div>
+            </div>
+            <div class="contact-links">
+                <a href="https://t.me/hodvs" target="_blank" class="ct-icon" aria-label="Telegram">
+                    <svg width="36" height="36" viewBox="0 0 24 24" fill="currentColor"><path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/></svg>
+                </a>
+                <a href="https://www.instagram.com/hodvs" target="_blank" class="ct-icon" aria-label="Instagram">
+                    <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="5"/><circle cx="17.5" cy="6.5" r="1.5" fill="currentColor" stroke="none"/></svg>
+                </a>
+                <a href="mailto:Thehodov@gmail.com" class="ct-email">THEHODOV@GMAIL.COM</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- VIDEO MODAL -->
+    <div class="v-modal" id="vModal">
+        <div class="vm-top">
+            <div><div class="vm-title" id="vmTitle"></div><div class="vm-tag" id="vmTag"></div></div>
+            <button class="vm-close" id="vmClose"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 6L6 18M6 6l12 12"/></svg></button>
+        </div>
+        <div class="vm-body">
+            <div class="vm-poster" id="vmPoster"><img id="vmPosterImg" src="" alt=""><div class="vm-poster-ov"><svg width="56" height="56" viewBox="0 0 24 24" fill="rgba(255,255,255,.25)"><polygon points="6,3 20,12 6,21"/></svg></div></div>
+        </div>
+    </div>
+
+    <!-- IMAGE LIGHTBOX -->
+    <div class="lb" id="lb">
+        <button class="lb-x" id="lbX"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 6L6 18M6 6l12 12"/></svg></button>
+        <img class="lb-img" id="lbImg" src="" alt="">
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
